@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=30&pause=800&color=FF0055&center=true&vCenter=true&width=750&lines=Hey.+I'm+Tohid+Shaikh.;aka+tsk.;I+don't+write+code+-+I+engineer+solutions.;Every+language.+Every+stack.+Zero+excuses.;Available+for+work.+Not+for+nonsense." alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=30&pause=800&color=FF0055&center=true&vCenter=true&width=750&lines=Hey.+I'm+Tohid+Shaikh.;I+don't+write+code+-+I+engineer+solutions.;Every+language.+Every+stack.+Zero+excuses.;Available+for+work.+Not+for+nonsense." alt="Typing" />
 
 <br/>
 
