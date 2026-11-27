@@ -106,10 +106,6 @@ transformer strategies fight for the crown and only the fittest engine survives.
 <img width="70%" src="https://streak-stats.demolab.com?user=mua47105-hue&hide_border=true&background=0B0E14&ring=FFD75E&fire=FFD75E&currStreakLabel=FFD75E&sideLabels=E8E6E3&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="streak stats"/>
 <br/><br/>
 <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mua47105-hue&bg_color=0B0E14&color=E8E6E3&line=FFD75E&point=00E5FF&area=true&area_color=E6B325&hide_border=true" alt="contribution activity graph"/>
-<br/><br/>
-<em>…and yes, a snake that eats my contribution graph while I sleep (which is disabled anyway):</em>
-<br/><br/>
-<img width="100%" src="https://raw.githubusercontent.com/mua47105-hue/mua47105-hue/output/github-contribution-grid-snake-dark.svg" alt="snake eating the contribution graph"/>
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
