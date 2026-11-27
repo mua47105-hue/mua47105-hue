@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Molten gold circuitry with a pulsing alchemist core">
+  <defs>
+    <radialGradient id="coreGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8DC"/>
+      <stop offset="30%" stop-color="#FFD75E"/>
+      <stop offset="70%" stop-color="#B8860B" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#B8860B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </radialGradient>
+    <linearGradient id="traceG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E6B325" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FFD75E" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="traceC" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#vig)"/>
+
+  <!-- faint grid -->
+  <g stroke="#FFD75E" stroke-opacity="0.05" stroke-width="1">
+    <line x1="0" y1="105" x2="1200" y2="105"/><line x1="0" y1="210" x2="1200" y2="210"/><line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="150" y1="0" x2="150" y2="420"/><line x1="300" y1="0" x2="300" y2="420"/><line x1="450" y1="0" x2="450" y2="420"/>
+    <line x1="750" y1="0" x2="750" y2="420"/><line x1="900" y1="0" x2="900" y2="420"/><line x1="1050" y1="0" x2="1050" y2="420"/>
+  </g>
+
+  <!-- PCB traces (gold) -->
+  <g fill="none" stroke="url(#traceG)" stroke-width="2.5" stroke-linecap="round">
+    <path d="M0,60 H140 L200,120 H320"/>
+    <path d="M0,180 H100 L160,240 H260 L320,300"/>
+    <path d="M0,360 H80 L140,300"/>
+    <path d="M320,120 L400,120 L460,180 L560,180"/>
+    <path d="M260,240 L360,240 L420,300 L520,300"/>
+  </g>
+  <!-- PCB traces (cyan accents) -->
+  <g fill="none" stroke="url(#traceC)" stroke-width="2" stroke-linecap="round">
+    <path d="M0,120 H60 L120,60 H240"/>
+    <path d="M0,300 H40 L100,240"/>
+    <path d="M120,420 L160,360 L240,360 L300,420"/>
+  </g>
+  <!-- solder nodes -->
+  <g fill="#FFD75E">
+    <circle cx="320" cy="120" r="4"/><circle cx="260" cy="240" r="4"/><circle cx="140" cy="300" r="4"/>
+    <circle cx="560" cy="180" r="4"/><circle cx="520" cy="300" r="4"/>
+  </g>
+  <g fill="#00E5FF">
+    <circle cx="240" cy="60" r="3.5"/><circle cx="100" cy="240" r="3.5"/><circle cx="290" cy="400" r="3.5"/>
+  </g>
+
+  <!-- energizing trace toward the core -->
+  <path id="energy" d="M0,210 H180 L260,150 L360,150 L430,210 L540,210" fill="none" stroke="#FFF3B0" stroke-width="2.5" stroke-dasharray="14 12" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-52" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M540,210 L600,210" fill="none" stroke="#FFF3B0" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- THE ALCHEMIST CORE -->
+  <g transform="translate(600,210)">
+    <circle r="150" fill="url(#coreGrad)" opacity="0.35">
+      <animate attributeName="r" values="140;165;140" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25;0.45;0.25" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="95" fill="none" stroke="#FFD75E" stroke-width="2" stroke-dasharray="4 9" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="70" fill="none" stroke="#E6B325" stroke-width="1.5" stroke-dasharray="2 7" opacity="0.6">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <g transform="rotate(45)">
+      <rect x="-26" y="-26" width="52" height="52" fill="none" stroke="#FFD75E" stroke-width="2.5">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="90" dur="8s" repeatCount="indefinite" additive="sum"/>
+      </rect>
+    </g>
+    <rect x="-13" y="-13" width="26" height="26" fill="#FFD75E" transform="rotate(45)">
+      <animate attributeName="opacity" values="1;0.65;1" dur="2.6s" repeatCount="indefinite"/>
+    </rect>
+    <circle r="46" fill="none" stroke="#00E5FF" stroke-width="1.2" opacity="0.35">
+      <animate attributeName="r" values="46;60" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- right side circuit bloom -->
+  <g fill="none" stroke="url(#traceG)" stroke-width="2.5" stroke-linecap="round">
+    <path d="M660,210 L740,210 L800,150 L920,150 L980,90 H1100"/>
+    <path d="M700,260 L780,260 L840,320 H960"/>
+    <path d="M660,180 L760,120 L860,120 L920,60"/>
+  </g>
+  <g fill="none" stroke="url(#traceC)" stroke-width="2" stroke-linecap="round">
+    <path d="M720,300 L800,360 H940 L1000,300 H1120"/>
+    <path d="M760,160 L820,220 L940,220"/>
+  </g>
+  <g fill="#FFD75E">
+    <circle cx="1100" cy="90" r="4"/><circle cx="960" cy="320" r="4"/><circle cx="920" cy="60" r="4"/>
+  </g>
+  <g fill="#00E5FF">
+    <circle cx="1120" cy="300" r="3.5"/><circle cx="940" cy="220" r="3.5"/>
+  </g>
+
+  <!-- floating code glyphs -->
+  <g font-family="Consolas,Menlo,'Courier New',monospace" fill="#FFD75E">
+    <text x="430" y="70" font-size="26" opacity="0.28">{ }</text>
+    <text x="880" y="380" font-size="24" opacity="0.25">&lt;/&gt;</text>
+    <text x="130" y="230" font-size="20" opacity="0.22">01</text>
+    <text x="1010" y="180" font-size="20" opacity="0.22" fill="#00E5FF">10</text>
+  </g>
+
+  <!-- rising embers -->
+  <g fill="#FFF3B0">
+    <circle r="2.5" opacity="0.9"><animateMotion path="M480,380 L470,300 L485,220 L475,140" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="7s" repeatCount="indefinite"/></circle>
+    <circle r="2" opacity="0.7"><animateMotion path="M540,400 L530,320 L545,240" dur="9s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="9s" begin="1s" repeatCount="indefinite"/></circle>
+    <circle r="2.5" opacity="0.8"><animateMotion path="M660,400 L650,320 L665,250 L655,170" dur="8s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.8;0" dur="8s" begin="2s" repeatCount="indefinite"/></circle>
+    <circle r="2" opacity="0.7"><animateMotion path="M720,390 L735,310 L725,230" dur="10s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.7;0" dur="10s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle r="1.8" opacity="0.6"><animateMotion path="M600,410 L590,330 L605,260" dur="11s" begin="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.6;0" dur="11s" begin="3s" repeatCount="indefinite"/></circle>
+    <circle r="2.2" opacity="0.8"><animateMotion path="M420,360 L430,290 L415,210" dur="9s" begin="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.8;0" dur="9s" begin="4s" repeatCount="indefinite"/></circle>
+    <circle r="1.6" opacity="0.5" fill="#00E5FF"><animateMotion path="M780,380 L790,300 L775,220" dur="12s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.5;0" dur="12s" begin="2s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>

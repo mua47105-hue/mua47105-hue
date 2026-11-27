@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 30" width="900" height="30" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="dgrad" gradientUnits="userSpaceOnUse" x1="10" y1="15" x2="890" y2="15">
+      <stop offset="0%" stop-color="#C9A227" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#E6B325" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#FFF3B0" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#E6B325" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#C9A227" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="10" y1="15" x2="890" y2="15" stroke="url(#dgrad)" stroke-width="2"/>
+  <rect x="445" y="10" width="10" height="10" fill="#0B0E14" stroke="#FFD75E" stroke-width="1.5" transform="rotate(45 450 15)"/>
+  <rect x="447" y="12" width="6" height="6" fill="#FFD75E" transform="rotate(45 450 15)"/>
+  <circle r="3" fill="#FFF3B0">
+    <animateMotion path="M10,15 L890,15" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2" fill="#00E5FF">
+    <animateMotion path="M890,15 L10,15" dur="4s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

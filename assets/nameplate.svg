@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 292" width="1000" height="292" role="img" aria-label="TSK — Tohid Shaikh, Code Alchemist">
+  <defs>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8DC"/>
+      <stop offset="30%" stop-color="#FFD75E"/>
+      <stop offset="52%" stop-color="#B8860B"/>
+      <stop offset="72%" stop-color="#FFD75E"/>
+      <stop offset="100%" stop-color="#8B6914"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD75E" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FFD75E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" gradientUnits="userSpaceOnUse" x1="240" y1="270" x2="760" y2="270">
+      <stop offset="0%" stop-color="#C9A227" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#E6B325" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#FFF3B0" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#E6B325" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#C9A227" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- breathing gold halo behind the monogram -->
+  <ellipse cx="500" cy="98" rx="260" ry="86" fill="url(#halo)">
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- TSK monogram -->
+  <text x="500" y="138" text-anchor="middle" font-family="'Arial Black','Segoe UI',Arial,sans-serif" font-size="120" font-weight="900" letter-spacing="8" fill="url(#goldGrad)">TSK</text>
+
+  <!-- subtitle -->
+  <text x="500" y="204" text-anchor="middle" font-family="Arial,'Helvetica Neue',sans-serif" font-size="27" font-weight="700" letter-spacing="10" fill="#00E5FF">TOHID SHAIKH — CODE ALCHEMIST</text>
+
+  <!-- tagline -->
+  <text x="500" y="240" text-anchor="middle" font-family="Consolas,Menlo,'Courier New',monospace" font-size="15" letter-spacing="3" fill="#8B949E">full-stack dev · quant builder · reverse engineer · agent-native</text>
+
+  <!-- underline with traveling lights -->
+  <line x1="240" y1="270" x2="760" y2="270" stroke="url(#lineGrad)" stroke-width="2"/>
+  <circle r="4" fill="#FFF3B0">
+    <animateMotion path="M240,270 L760,270" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="2.5" fill="#00E5FF">
+    <animateMotion path="M760,270 L240,270" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>

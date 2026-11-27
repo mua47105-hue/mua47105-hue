@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 596" width="980" height="596" role="img" aria-label="tsk terminal boot sequence">
+  <defs>
+    <clipPath id="c1"><rect x="40" y="76" height="30" width="0"><animate attributeName="width" values="0;900" dur="0.4s" begin="0.3s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c2"><rect x="40" y="112" height="30" width="0"><animate attributeName="width" values="0;900" dur="2.1s" begin="0.9s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c3"><rect x="40" y="160" height="30" width="0"><animate attributeName="width" values="0;900" dur="1.35s" begin="3.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c4"><rect x="40" y="196" height="30" width="0"><animate attributeName="width" values="0;900" dur="1.5s" begin="4.75s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c5"><rect x="40" y="232" height="30" width="0"><animate attributeName="width" values="0;900" dur="2.3s" begin="6.4s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c6"><rect x="40" y="268" height="30" width="0"><animate attributeName="width" values="0;900" dur="3.15s" begin="8.9s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c7"><rect x="40" y="304" height="30" width="0"><animate attributeName="width" values="0;900" dur="1.8s" begin="12.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c8"><rect x="40" y="352" height="30" width="0"><animate attributeName="width" values="0;900" dur="1.2s" begin="14.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c9"><rect x="40" y="388" height="30" width="0"><animate attributeName="width" values="0;900" dur="2.85s" begin="15.6s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c10"><rect x="40" y="436" height="30" width="0"><animate attributeName="width" values="0;900" dur="1.65s" begin="18.6s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c11"><rect x="40" y="472" height="30" width="0"><animate attributeName="width" values="0;900" dur="2.55s" begin="20.4s" fill="freeze"/></rect></clipPath>
+    <clipPath id="c12"><rect x="40" y="508" height="30" width="0"><animate attributeName="width" values="0;900" dur="0.15s" begin="23.1s" fill="freeze"/></rect></clipPath>
+  </defs>
+
+  <!-- window -->
+  <rect x="10" y="10" width="960" height="576" rx="14" fill="#0B0E14" stroke="#2A2F3A" stroke-width="2"/>
+  <path d="M10,54 L10,24 Q10,10 24,10 L956,10 Q970,10 970,24 L970,54 Z" fill="#11151C"/>
+  <line x1="10" y1="54" x2="970" y2="54" stroke="#2A2F3A" stroke-width="1.5"/>
+  <circle cx="40" cy="32" r="7" fill="#FF5F56"/>
+  <circle cx="66" cy="32" r="7" fill="#FFBD2E"/>
+  <circle cx="92" cy="32" r="7" fill="#27C93F"/>
+  <text x="490" y="39" text-anchor="middle" font-family="Consolas,Menlo,'Courier New',monospace" font-size="16" fill="#8B949E">tsk@nightshift: ~/forge</text>
+
+  <g font-family="Consolas,Menlo,'Courier New',monospace" font-size="19">
+    <text x="40" y="96" clip-path="url(#c1)"><tspan fill="#00E5FF">$</tspan><tspan fill="#E8E6E3"> whoami</tspan></text>
+    <text x="40" y="132" fill="#FFD75E" clip-path="url(#c2)">tsk — Tohid Shaikh · full-stack developer</text>
+    <text x="40" y="180" clip-path="url(#c3)"><tspan fill="#00E5FF">$</tspan><tspan fill="#E8E6E3"> cat /etc/tsk/identity.yml</tspan></text>
+    <text x="40" y="216" clip-path="url(#c4)"><tspan fill="#00E5FF">education:</tspan><tspan fill="#E8E6E3">   "Class 12 Science"</tspan></text>
+    <text x="40" y="252" clip-path="url(#c5)"><tspan fill="#00E5FF">stack:</tspan><tspan fill="#E8E6E3">       [TypeScript, Python, Java, Kotlin, JS]</tspan></text>
+    <text x="40" y="288" clip-path="url(#c6)"><tspan fill="#00E5FF">obsession:</tspan><tspan fill="#E8E6E3">  quant systems · reverse engineering · agent loops</tspan></text>
+    <text x="40" y="324" clip-path="url(#c7)"><tspan fill="#00E5FF">fuel:</tspan><tspan fill="#E8E6E3">        chai × 3AM build sessions</tspan></text>
+    <text x="40" y="372" clip-path="url(#c8)"><tspan fill="#00E5FF">$</tspan><tspan fill="#E8E6E3"> systemctl status sleep</tspan></text>
+    <text x="40" y="408" clip-path="url(#c9)"><tspan fill="#FF6B6B">●</tspan><tspan fill="#8B949E"> sleep.service — inactive (dead)  </tspan><tspan fill="#C9A227"># 3AM is a feature, not a bug</tspan></text>
+    <text x="40" y="456" clip-path="url(#c10)"><tspan fill="#00E5FF">$</tspan><tspan fill="#E8E6E3"> ./gauntlet --run --until=it-wins</tspan></text>
+    <text x="40" y="492" fill="#FFD75E" clip-path="url(#c11)">▸ builders fanned out ▸ critics unleashed ▸ looping…</text>
+    <text x="40" y="528" clip-path="url(#c12)"><tspan fill="#00E5FF">$</tspan></text>
+    <rect x="58" y="509" width="13" height="24" fill="#FFD75E" opacity="0">
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.2s" begin="23.3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
