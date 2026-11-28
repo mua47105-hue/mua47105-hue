@@ -1,8 +1,15 @@
 {
   "chess": {
-    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-    "last_moves": [],
-    "leaderboard": {},
+    "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+    "last_moves": [
+      {
+        "move": "E2\u2192E4 \u00b7 e4",
+        "user": "mua47105-hue"
+      }
+    ],
+    "leaderboard": {
+      "mua47105-hue": 1
+    },
     "games": 0,
     "pending_result": null
   },

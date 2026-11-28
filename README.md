@@ -133,7 +133,7 @@ re-renders this README and commits. One click. No install. The whole internet is
 ### ♟️ GOLDEN GAMBIT — chess vs. the world
 
 <!-- BEGIN CHESS TURN -->
-It's **White ♔** to move.
+It's **Black ♚** to move.
 <!-- END CHESS TURN -->
 
 <!-- BEGIN CHESS BOARD -->
@@ -143,9 +143,9 @@ It's **White ♔** to move.
 | **7** | ♟ | ♟ | ♟ | ♟ | ♟ | ♟ | ♟ | ♟ | **7** |
 | **6** | · | · | · | · | · | · | · | · | **6** |
 | **5** | · | · | · | · | · | · | · | · | **5** |
-| **4** | · | · | · | · | · | · | · | · | **4** |
+| **4** | · | · | · | · | ♙ | · | · | · | **4** |
 | **3** | · | · | · | · | · | · | · | · | **3** |
-| **2** | ♙ | ♙ | ♙ | ♙ | ♙ | ♙ | ♙ | ♙ | **2** |
+| **2** | ♙ | ♙ | ♙ | ♙ | · | ♙ | ♙ | ♙ | **2** |
 | **1** | ♖ | ♘ | ♗ | ♕ | ♔ | ♗ | ♘ | ♖ | **1** |
 <!-- END CHESS BOARD -->
 
@@ -154,16 +154,16 @@ It's **White ♔** to move.
 <!-- BEGIN CHESS MOVES -->
 | FROM | CLICK A DESTINATION → each opens an issue — just hit Submit |
 |:---:|:---|
-| **B1** | [A3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+B1+to+A3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [C3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+B1+to+C3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
-| **G1** | [F3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+G1+to+F3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [H3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+G1+to+H3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
-| **A2** | [A3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+A2+to+A3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [A4](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+A2+to+A4&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
-| **B2** | [B3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+B2+to+B3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [B4](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+B2+to+B4&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
-| **C2** | [C3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+C2+to+C3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [C4](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+C2+to+C4&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
-| **D2** | [D3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+D2+to+D3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [D4](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+D2+to+D4&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
-| **E2** | [E3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+E2+to+E3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [E4](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+E2+to+E4&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
-| **F2** | [F3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+F2+to+F3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [F4](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+F2+to+F4&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
-| **G2** | [G3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+G2+to+G3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [G4](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+G2+to+G4&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
-| **H2** | [H3](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+H2+to+H3&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [H4](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+H2+to+H4&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
+| **A7** | [A5](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+A7+to+A5&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [A6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+A7+to+A6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
+| **B7** | [B5](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+B7+to+B5&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [B6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+B7+to+B6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
+| **C7** | [C5](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+C7+to+C5&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [C6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+C7+to+C6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
+| **D7** | [D5](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+D7+to+D5&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [D6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+D7+to+D6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
+| **E7** | [E5](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+E7+to+E5&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [E6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+E7+to+E6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
+| **F7** | [F5](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+F7+to+F5&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [F6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+F7+to+F6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
+| **G7** | [G5](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+G7+to+G5&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [G6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+G7+to+G6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
+| **H7** | [H5](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+H7+to+H5&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [H6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+H7+to+H6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
+| **B8** | [A6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+B8+to+A6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [C6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+B8+to+C6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
+| **G8** | [F6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+G8+to+F6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) [H6](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Chess%3A+Move+G8+to+H6&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29) |
 <!-- END CHESS MOVES -->
 
 <details>
@@ -173,7 +173,7 @@ It's **White ♔** to move.
 <!-- BEGIN CHESS LAST -->
 | Move | By |
 |:---:|:---|
-| — | *the board is virgin — be the first* |
+| `E2→E4 · e4` | [@mua47105-hue](https://github.com/mua47105-hue) |
 <!-- END CHESS LAST -->
 
 </details>
@@ -185,7 +185,7 @@ It's **White ♔** to move.
 <!-- BEGIN CHESS TOP -->
 | Moves | Player |
 |:---:|:---|
-| — | *the throne is empty — claim it* |
+| 1 | 🥇 [@mua47105-hue](https://github.com/mua47105-hue) |
 <!-- END CHESS TOP -->
 
 </details>
