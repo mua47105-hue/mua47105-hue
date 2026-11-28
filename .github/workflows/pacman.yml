@@ -1,0 +1,33 @@
+name: 👻 Arcade Contribution Graphs (pacman / breakout / tetris)
+
+on:
+  schedule:
+    - cron: "15 0 * * *" # daily, 00:15 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Generate arcade contribution SVGs
+        uses: abozanona/pacman-contribution-graph@main
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: 'pacman,breakout,tetris'
+
+      - name: Push SVGs to the pacman branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: pacman
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

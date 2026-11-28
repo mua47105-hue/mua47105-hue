@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="46" viewBox="0 0 1010 46">
+  <!-- TSK · Golden Arcade marquee ticker (seamless loop, SMIL) -->
+  <rect width="1010" height="46" rx="10" fill="#0B0E14"/>
+  <rect x="2" y="2" width="1006" height="42" rx="8" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+  <clipPath id="marquee-clip">
+    <rect x="8" y="0" width="994" height="46"/>
+  </clipPath>
+  <g clip-path="url(#marquee-clip)" font-family="'Courier New', monospace" font-size="19" font-weight="bold">
+    <text y="30" fill="#FFD75E">
+      <tspan x="0" textLength="1120" lengthAdjust="spacingAndGlyphs">&#9733; INSERT COIN &#9733; THE GOLDEN ARCADE IS OPEN &#9733; PLAY CHESS &#9733; DROP A DISC &#9733; FORGE GOLD &#9733; SHIP AT 3AM &#9733; </tspan>
+      <tspan x="1120" textLength="1120" lengthAdjust="spacingAndGlyphs">&#9733; INSERT COIN &#9733; THE GOLDEN ARCADE IS OPEN &#9733; PLAY CHESS &#9733; DROP A DISC &#9733; FORGE GOLD &#9733; SHIP AT 3AM &#9733; </tspan>
+      <animateTransform attributeName="transform" attributeType="XML" type="translate" from="0 0" to="-1120 0" dur="18s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="128" viewBox="0 0 720 128">
+  <!-- TSK · Golden Arcade neon sign -->
+  <defs>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="720" height="128" rx="14" fill="#0B0E14"/>
+  <rect x="3" y="3" width="714" height="122" rx="12" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
+  <rect x="9" y="9" width="702" height="110" rx="9" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.45"/>
+  <text x="360" y="56" text-anchor="middle" font-family="'Courier New', monospace" font-size="34" font-weight="bold" fill="#FFD75E" filter="url(#glow)">&#10022; THE GOLDEN ARCADE &#10022;</text>
+  <g font-family="'Courier New', monospace" font-size="16" fill="#E8E6E3">
+    <text x="360" y="90" text-anchor="middle">2 GAMES &#183; 0 QUARTERS &#183; &#8734; GLORY &#183; THE WHOLE INTERNET IS ONE PLAYER</text>
+    <text x="360" y="111" text-anchor="middle" fill="#FFD75E" font-weight="bold">INSERT COIN &#11044; PRESS START &#9654;</text>
+    <animate attributeName="opacity" values="1;0.15;1" keyTimes="0;0.5;1" dur="1.6s" repeatCount="indefinite"/>
+  </g>
+</svg>
