@@ -79,7 +79,7 @@ def main():
     subprocess.run(["git", "add", "README.md"], cwd=REPO_ROOT, check=True, capture_output=True)
     diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=REPO_ROOT, capture_output=True)
     if diff.returncode != 0:
-        subprocess.run(["git", "commit", "-m", "\uD83D\uDCA1 fun fact refresh (daily, auto)"], cwd=REPO_ROOT,
+        subprocess.run(["git", "commit", "-m", "\U0001F4A1 fun fact refresh (daily, auto)"], cwd=REPO_ROOT,
                        check=True, capture_output=True)
         subprocess.run(["git", "push"], cwd=REPO_ROOT, check=True, capture_output=True)
         print("committed + pushed")

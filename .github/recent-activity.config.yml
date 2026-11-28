@@ -1,0 +1,21 @@
+# TSK · the forge never sleeps — recent-activity settings
+settings:
+  username: mua47105-hue
+  commit_msg: "⚡ the forge never sleeps — activity refresh (auto)"
+  max_lines: 6
+  readme_file: ./README.md
+  commit_name: tsk-forge-bot
+  commit_email: 41898282+github-actions[bot]@users.noreply.github.com
+  date:
+    timezone: "+00:00"
+    text: "Last forge refresh: {DATE}"
+    format: "dddd, mmmm dS, yyyy, h:MM:ss TT UTC"
+  line_prefix: "{NUM}."
+messages:
+  push: "🛠️ Pushed {AMOUNT} commit(s) to {REPO}"
+  pr_opened: "🚀 Opened PR {ID} in {REPO}"
+  pr_merged: "🏆 Merged PR {ID} in {REPO}"
+  issue_opened: "❗️ Opened issue {ID} in {REPO}"
+  new_star: "⭐ Starred {REPO}"
+  create_repo: "📔 Forged new repository {REPO}"
+  new_release: "✌️ Released {ID} in {REPO}"
