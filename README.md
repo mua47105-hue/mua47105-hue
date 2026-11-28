@@ -193,7 +193,7 @@ It's **Black ♚** to move.
 ### 🔴 FORGE FOUR — connect 4 vs. the world
 
 <!-- BEGIN C4 TURN -->
-It's **Red 🔴** to drop.
+It's **Yellow 🟡** to drop.
 <!-- END C4 TURN -->
 
 <!-- BEGIN C4 BOARD -->
@@ -204,7 +204,7 @@ It's **Red 🔴** to drop.
 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| ⬜ | ⬜ | ⬜ | 🔴 | ⬜ | ⬜ | ⬜ |
 <!-- END C4 BOARD -->
 
 <div align="center">
@@ -228,7 +228,7 @@ It's **Red 🔴** to drop.
 <!-- BEGIN C4 LAST -->
 | Move | By |
 |:---:|:---|
-| — | *the board is virgin — be the first* |
+| `col 4` | [@mua47105-hue](https://github.com/mua47105-hue) |
 <!-- END C4 LAST -->
 
 </details>
@@ -240,7 +240,7 @@ It's **Red 🔴** to drop.
 <!-- BEGIN C4 TOP -->
 | Moves | Player |
 |:---:|:---|
-| — | *the throne is empty — claim it* |
+| 1 | 🥇 [@mua47105-hue](https://github.com/mua47105-hue) |
 <!-- END C4 TOP -->
 
 </details>

@@ -64,14 +64,21 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0
       ]
     ],
-    "last_moves": [],
-    "leaderboard": {},
+    "last_moves": [
+      {
+        "move": "col 4",
+        "user": "mua47105-hue"
+      }
+    ],
+    "leaderboard": {
+      "mua47105-hue": 1
+    },
     "games": 0,
     "pending_result": null
   }
