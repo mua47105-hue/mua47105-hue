@@ -257,6 +257,21 @@ It's **Red 🔴** to drop.
 Bring a friend. Play against each other through the comments. Try to checkmate the internet.
 </details>
 
+### ☁️ THE GOLD CLOUD — sign the arcade wall
+
+<div align="center">
+
+<img src="assets/wordcloud.png" width="96%" alt="the gold cloud — every visitor who signed the arcade wall, drawn in gold"/>
+
+**✍️ [ADD YOUR NAME](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Cloud%3A+Add+YOUR_NAME&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29)**
+— no chess skills required. Replace `YOUR_NAME` with your handle, hit **Submit new issue**, and ~30 seconds later the cloud redraws itself with your name in gold. Forever.
+**· 🎲 [RESHUFFLE THE CONSTELLATION](https://github.com/mua47105-hue/mua47105-hue/issues/new?title=Cloud%3A+Shuffle&body=Just+click+%22Submit+new+issue%22.+Do+not+change+the+title+%3B%29)**
+— same signatures, brand-new layout.
+
+<sub>every name on this wall belongs to a real visitor — the arcade's guestbook, rendered by GitHub Actions</sub>
+
+</div>
+
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
 ## 🏆 THE VAULT
