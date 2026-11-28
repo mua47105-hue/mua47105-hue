@@ -391,7 +391,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The first computer bug was an actual moth — taped into the Harvard Mark II logbook in 1947.❞</i>
+<i>❝The first webcam watched a coffee pot at Cambridge University, starting in 1993.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
