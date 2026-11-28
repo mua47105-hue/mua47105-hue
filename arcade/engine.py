@@ -1,22 +1,20 @@
 #!/usr/bin/env python3
 """
-TSK · THE GOLDEN ARCADE ENGINE
-==============================
+TSK · THE GOLDEN ARCADE ENGINE v2
+=================================
 A playable GitHub profile: chess + connect 4, powered by GitHub Issues
-(for input) and GitHub Actions (for compute). Every move a visitor makes:
+(for input) and GitHub Actions (for compute).
 
-    click a move link -> issue opens -> submit -> THIS script runs ->
-    validates the move, plays it, re-renders the boards inside README.md,
-    commits, and closes the issue with a receipt.
+v2 — ORPHAN RECOVERY: GitHub's concurrency group cancels queued runs when
+newer ones arrive, which can silently drop a visitor's move. Every run now
+DRAINS all open move-issues after handling its own, so a cancelled run's
+move is replayed by the next trigger. Never lose a move.
 
-Modes (auto-detected from env):
-  * ISSUE_TITLE set   -> a move was submitted via issue
-  * ISSUE_TITLE empty -> repair / re-render mode (workflow_dispatch)
-
-Local usage:
-  python arcade/engine.py --render-only   # just fill README markers
-  ARCADE_DRY_RUN=1 ISSUE_TITLE="Chess: Move E2 to E4" ISSUE_USER=tester \
-      ISSUE_NUMBER=1 python arcade/engine.py   # simulate a move, no git/gh
+Modes:
+  * ISSUE_TITLE set          -> play that move, then drain the rest
+  * --render-only            -> just fill README markers, no git, no drain
+  * --drain-only             -> replay every open move-issue, no re-render
+  * no title, no flags       -> repair mode: re-render boards + drain
 """
 
 import json
@@ -39,8 +37,8 @@ UNICODE_PIECES = {
     "R": "\u2656", "N": "\u2658", "B": "\u2657", "Q": "\u2655", "K": "\u2654", "P": "\u2659",
     "r": "\u265C", "n": "\u265E", "b": "\u265D", "q": "\u265B", "k": "\u265A", "p": "\u265F",
 }
-C4_SYM = {0: "\u2B1C", 1: "\U0001F534", 2: "\U0001F7E1"}  # white red yellow
-MEDALS = ["\U0001F947", "\U0001F948", "\U0001F949"]  # gold silver bronze
+C4_SYM = {0: "\u2B1C", 1: "\U0001F534", 2: "\U0001F7E1"}
+MEDALS = ["\U0001F947", "\U0001F948", "\U0001F949"]
 
 
 # ---------------------------------------------------------------- state
@@ -67,7 +65,6 @@ def load_state():
     if STATE_FILE.exists():
         try:
             state = json.loads(STATE_FILE.read_text(encoding="utf-8"))
-            # sanity: must parse
             chess.Board(state["chess"]["fen"])
             assert len(state["connect4"]["grid"]) == 6
             return state
@@ -324,32 +321,32 @@ def close_issue(number, comment):
     )
 
 
-# ---------------------------------------------------------------- main
+# ---------------------------------------------------------------- move dispatch
 CHESS_RE = re.compile(r"^Chess:\s*Move\s+([A-Ha-h][1-8])\s+to\s+([A-Ha-h][1-8])$")
 C4_RE = re.compile(r"^Connect4:\s*Put\s+([1-7])$")
 
 
-def main():
-    render_only = "--render-only" in sys.argv
-    title = os.environ.get("ISSUE_TITLE", "").strip()
-    user = os.environ.get("ISSUE_USER", "").strip() or "ghost"
-    number = os.environ.get("ISSUE_NUMBER", "").strip()
+def issue_is_open(number):
+    """Defense in depth: an already-closed issue was handled by another run."""
+    if os.environ.get("ARCADE_DRY_RUN") or not number:
+        return True
+    out = subprocess.run(
+        ["gh", "issue", "view", number, "--repo", "%s/%s" % (OWNER, OWNER),
+         "--json", "state"], check=False, capture_output=True, text=True)
+    try:
+        return json.loads(out.stdout).get("state") == "OPEN"
+    except Exception:
+        return True
 
-    if render_only or not title:
-        state = load_state()
-        apply_readme(state)
-        save_state(state)
-        print("README boards re-rendered from state")
-        if render_only:
-            return
-        commit_and_push("\U0001F3AE arcade: boards re-rendered (auto)")
-        return
 
+def play_issue_move(title, user, number):
+    """Play a single move described by an issue title. True if handled."""
     m_chess, m_c4 = CHESS_RE.match(title), C4_RE.match(title)
     if not m_chess and not m_c4:
-        print("issue not an arcade move \u2014 ignoring:", title)
-        return
-
+        return False
+    if not issue_is_open(number):
+        print("issue #%s already handled elsewhere — skipping" % number)
+        return True
     state = load_state()
     if m_chess:
         ok, msg = handle_chess(state, user, m_chess.group(1), m_chess.group(2))
@@ -358,7 +355,6 @@ def main():
         col = int(m_c4.group(1))
         ok, msg = handle_c4(state, user, col)
         commit_msg = "\u25CF\uFE0F arcade: red/yellow \u2192 col %d by @%s" % (col, user)
-
     if ok:
         save_state(state)
         apply_readme(state)
@@ -366,6 +362,69 @@ def main():
         close_issue(number, msg + " \u2014 the board updated: https://github.com/%s/%s#readme" % (OWNER, OWNER))
     else:
         close_issue(number, msg)
+    return True
+
+
+def drain_open_issues():
+    """Replay moves whose runs were cancelled by the concurrency group."""
+    if os.environ.get("ARCADE_DRY_RUN"):
+        print("[dry-run] drain skipped")
+        return 0
+    out = subprocess.run(
+        ["gh", "issue", "list", "--repo", "%s/%s" % (OWNER, OWNER),
+         "--state", "open", "--limit", "50", "--json", "number,title,author"],
+        check=False, capture_output=True, text=True)
+    try:
+        issues = json.loads(out.stdout or "[]")
+    except ValueError:
+        print("drain: could not parse issue list:", (out.stderr or "")[:120])
+        return 0
+    replayed = 0
+    for it in issues:
+        title = (it.get("title") or "").strip()
+        user = ((it.get("author") or {}) or {}).get("login") or "ghost"
+        number = str(it.get("number") or "")
+        if number and (CHESS_RE.match(title) or C4_RE.match(title)):
+            print("drain: replaying dropped move:", title)
+            if play_issue_move(title, user, number):
+                replayed += 1
+    if not replayed:
+        print("drain: no dropped moves")
+    return replayed
+
+
+# ---------------------------------------------------------------- main
+def main():
+    render_only = "--render-only" in sys.argv
+    drain_only = "--drain-only" in sys.argv
+    title = os.environ.get("ISSUE_TITLE", "").strip()
+    user = os.environ.get("ISSUE_USER", "").strip() or "ghost"
+    number = os.environ.get("ISSUE_NUMBER", "").strip()
+
+    if render_only:
+        state = load_state()
+        apply_readme(state)
+        save_state(state)
+        print("README boards re-rendered from state (render-only)")
+        return
+
+    if drain_only:
+        drain_open_issues()
+        return
+
+    if title:
+        if not play_issue_move(title, user, number):
+            print("issue not an arcade move \u2014 ignoring:", title)
+    else:
+        # repair mode (manual dispatch): re-render + commit
+        state = load_state()
+        apply_readme(state)
+        save_state(state)
+        print("README boards re-rendered from state")
+        commit_and_push("\U0001F3AE arcade: boards re-rendered (auto)")
+
+    # orphan recovery: runs cancelled while queued drop their move — sweep
+    drain_open_issues()
 
 
 if __name__ == "__main__":

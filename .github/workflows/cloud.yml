@@ -28,7 +28,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install cloud deps
-        run: pip install wordcloud
+        run: pip install wordcloud chess
 
       - name: Sign the wall (or reshuffle)
         env:
@@ -37,3 +37,8 @@ jobs:
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           GH_TOKEN: ${{ github.token }}
         run: python .github/scripts/cloud.py
+
+      - name: Sweep any dropped board moves
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python arcade/engine.py --drain-only

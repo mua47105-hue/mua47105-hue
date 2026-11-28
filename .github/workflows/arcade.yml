@@ -29,7 +29,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install engine deps
-        run: pip install chess
+        run: pip install chess wordcloud
 
       - name: Play the move (or re-render boards)
         env:
@@ -38,3 +38,8 @@ jobs:
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           GH_TOKEN: ${{ github.token }}
         run: python arcade/engine.py
+
+      - name: Sweep any dropped cloud signatures
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python .github/scripts/cloud.py --drain-only

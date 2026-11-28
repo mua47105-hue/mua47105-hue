@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """
-TSK · THE GOLD CLOUD — the arcade's signature wall
-==================================================
+TSK · THE GOLD CLOUD — the arcade's signature wall (v2)
+=======================================================
 Anyone can sign the wall with one click:
   issue "Cloud: Add <name>"  -> the name joins the cloud, PNG regenerates
   issue "Cloud: Shuffle"     -> same names, brand new layout
-Powered by GitHub Issues (input) + Actions (compute), same as the arcade.
+
+v2 — ORPHAN RECOVERY: GitHub's concurrency group can cancel queued runs,
+dropping a signature. Every run drains all open Cloud: issues afterwards,
+so nothing is ever lost.
 
 Local usage:
   python .github/scripts/cloud.py --init              # seed host name only
@@ -119,38 +122,42 @@ ADD_RE = re.compile(r"^Cloud:\s*Add\s+([A-Za-z0-9_\-]+)\s*$", re.I)
 SHUF_RE = re.compile(r"^Cloud:\s*Shuffle\s*$", re.I)
 
 
-def main():
-    init = "--init" in sys.argv
-    title = os.environ.get("ISSUE_TITLE", "").strip()
-    user = os.environ.get("ISSUE_USER", "").strip() or "ghost"
-    number = os.environ.get("ISSUE_NUMBER", "").strip()
+def issue_is_open(number):
+    """Defense in depth: an already-closed issue was handled by another run."""
+    import json
+    if os.environ.get("ARCADE_DRY_RUN") or not number:
+        return True
+    out = subprocess.run(
+        ["gh", "issue", "view", number, "--repo", f"{OWNER}/{OWNER}",
+         "--json", "state"], check=False, capture_output=True, text=True)
+    try:
+        return json.loads(out.stdout).get("state") == "OPEN"
+    except Exception:
+        return True
 
-    if init:
-        names = load_names()
-        if OWNER not in [n.lower() for n in names]:
-            names.insert(0, OWNER)
-        save_names(names)
-        render(names, seed=4747)
-        return
 
+def cloud_issue(title, user, number):
+    """Handle one Cloud: issue. True if it was a cloud action."""
+    import json
     m_add, m_shuf = ADD_RE.match(title), SHUF_RE.match(title)
     if not m_add and not m_shuf:
-        print("issue not a cloud action — ignoring:", title)
-        return
-
+        return False
+    if not issue_is_open(number):
+        print("issue #%s already handled elsewhere — skipping" % number)
+        return True
     names = load_names()
 
     if m_add:
         name = m_add.group(1)
         if name.lower() in FORBIDDEN:
             close_issue(number, f"@{user}, that's the placeholder — replace YOUR_NAME with your actual GitHub handle and submit again ;)")
-            return
+            return True
         if name.lower() in (n.lower() for n in names):
             close_issue(number, f"@{user}, **{name}** is already on the wall — but it gets bigger every time someone new signs. Shuffles are free: open a **Cloud: Shuffle** issue!")
-            return
+            return True
         if len(names) >= MAX_NAMES:
             close_issue(number, f"@{user}, the wall is full ({MAX_NAMES} names) — the gallery is closed. Thanks for visiting the arcade!")
-            return
+            return True
         names.append(name)
         save_names(names)
         render(names)
@@ -159,10 +166,62 @@ def main():
     else:
         if len(names) < 1:
             close_issue(number, "the wall is empty — nothing to shuffle yet. Add the first name!")
-            return
+            return True
         render(names)
         commit_and_push(f"☁️ gold cloud: reshuffled ({len(names)} names)")
         close_issue(number, f"🎲 Shuffled! Same signatures, brand new constellation: https://github.com/{OWNER}#readme")
+    return True
+
+
+def drain_open_issues():
+    """Replay signatures whose runs were cancelled by the concurrency group."""
+    import json
+    if os.environ.get("ARCADE_DRY_RUN"):
+        print("[dry-run] drain skipped")
+        return 0
+    out = subprocess.run(
+        ["gh", "issue", "list", "--repo", f"{OWNER}/{OWNER}",
+         "--state", "open", "--limit", "50", "--json", "number,title,author"],
+        check=False, capture_output=True, text=True)
+    try:
+        issues = json.loads(out.stdout or "[]")
+    except ValueError:
+        print("drain: could not parse issue list:", (out.stderr or "")[:120])
+        return 0
+    replayed = 0
+    for it in issues:
+        title = (it.get("title") or "").strip()
+        user = ((it.get("author") or {}) or {}).get("login") or "ghost"
+        number = str(it.get("number") or "")
+        if number and (ADD_RE.match(title) or SHUF_RE.match(title)):
+            print("drain: replaying dropped cloud action:", title)
+            if cloud_issue(title, user, number):
+                replayed += 1
+    if not replayed:
+        print("drain: no dropped cloud actions")
+    return replayed
+
+
+def main():
+    if "--init" in sys.argv:
+        names = load_names()
+        if OWNER not in [n.lower() for n in names]:
+            names.insert(0, OWNER)
+        save_names(names)
+        render(names, seed=4747)
+        return
+
+    drain_only = "--drain-only" in sys.argv
+    title = os.environ.get("ISSUE_TITLE", "").strip()
+    user = os.environ.get("ISSUE_USER", "").strip() or "ghost"
+    number = os.environ.get("ISSUE_NUMBER", "").strip()
+
+    if title and not drain_only:
+        if not cloud_issue(title, user, number):
+            print("issue not a cloud action — ignoring:", title)
+
+    # orphan recovery: sweep anything a cancelled run dropped
+    drain_open_issues()
 
 
 if __name__ == "__main__":
