@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The first webcam watched a coffee pot at Cambridge University, starting in 1993.❞</i>
+<i>❝The GIF was invented at CompuServe in 1987.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
