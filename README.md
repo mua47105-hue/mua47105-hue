@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝Microsoft invested $150 million in Apple in 1997 — keeping its rival alive.❞</i>
+<i>❝The first 'hello, world' program was written by Brian Kernighan in the early 1970s.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
