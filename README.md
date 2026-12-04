@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝Bluetooth is named after Harald Bluetooth, a 10th-century Danish king.❞</i>
+<i>❝IBM's RAMAC (1956), the first hard drive, stored 5 MB and weighed about a ton.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
