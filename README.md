@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The Year 2038 problem will break 32-bit Unix clocks on January 19, 2038.❞</i>
+<i>❝Space Invaders speeds up as you clear aliens because the 1978 hardware had fewer sprites to draw — the designers kept the effect.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
