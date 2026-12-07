@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝Space Invaders speeds up as you clear aliens because the 1978 hardware had fewer sprites to draw — the designers kept the effect.❞</i>
+<i>❝Windows 1.0 shipped in 1985 on two floppy disks.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
