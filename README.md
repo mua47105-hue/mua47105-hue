@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝Windows 1.0 shipped in 1985 on two floppy disks.❞</i>
+<i>❝The first YouTube video, 'Me at the zoo', is 19 seconds long.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
