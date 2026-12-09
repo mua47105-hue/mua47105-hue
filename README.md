@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The first YouTube video, 'Me at the zoo', is 19 seconds long.❞</i>
+<i>❝Wi-Fi doesn't officially stand for anything — it was coined by a branding agency in 1999.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
