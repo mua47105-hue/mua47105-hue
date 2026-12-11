@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The C programming language was created in 1972 to build the UNIX operating system.❞</i>
+<i>❝The first tweet ever was 'just setting up my twttr' (2006).❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
