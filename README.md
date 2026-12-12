@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The first tweet ever was 'just setting up my twttr' (2006).❞</i>
+<i>❝The Chrome offline dinosaur game was built in 2014 as a playful error page for no-internet.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
