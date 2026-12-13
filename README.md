@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The Chrome offline dinosaur game was built in 2014 as a playful error page for no-internet.❞</i>
+<i>❝The name 'C++' is a programmer joke: it means 'C, incremented'.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
