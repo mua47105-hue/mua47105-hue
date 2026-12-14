@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The name 'C++' is a programmer joke: it means 'C, incremented'.❞</i>
+<i>❝The Linux penguin is named Tux — short for (T)orvalds (U)niX.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
