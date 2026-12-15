@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The Linux penguin is named Tux — short for (T)orvalds (U)niX.❞</i>
+<i>❝GitHub launched in April 2008, built on Ruby on Rails.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
