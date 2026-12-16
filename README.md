@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝GitHub launched in April 2008, built on Ruby on Rails.❞</i>
+<i>❝The first computer bug was an actual moth — taped into the Harvard Mark II logbook in 1947.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
