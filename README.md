@@ -533,7 +533,7 @@ minute and hour hands rotate in real time and never drift. It runs on **UTC** â€
 
 <p align="right">
 <!--RECENT_ACTIVITY:last_update-->
-<i>Last forge refresh</i> : <b>Thursday, December 17th, 2026, 4:11:12 PM</b>
+<i>Last forge refresh</i> : <b>Thursday, December 17th, 2026, 8:53:24 PM</b>
 <!--RECENT_ACTIVITY:last_update_end-->
 </p>
 
