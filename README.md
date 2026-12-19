@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The first message ever sent on ARPANET was 'LO' — the system crashed while typing 'LOGIN'. (1969)❞</i>
+<i>❝The first computer mouse, built in 1964, was carved out of wood.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
