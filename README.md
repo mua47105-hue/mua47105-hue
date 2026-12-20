@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The first computer mouse, built in 1964, was carved out of wood.❞</i>
+<i>❝Brendan Eich wrote the first version of JavaScript in just 10 days, in 1995.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
