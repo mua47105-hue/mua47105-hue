@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝Brendan Eich wrote the first version of JavaScript in just 10 days, in 1995.❞</i>
+<i>❝Ada Lovelace wrote the first computer program in the 1840s — a century before computers existed.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
