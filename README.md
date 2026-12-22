@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝Ada Lovelace wrote the first computer program in the 1840s — a century before computers existed.❞</i>
+<i>❝The word 'robot' comes from the Czech 'robota', meaning forced labor.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
