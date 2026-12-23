@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The word 'robot' comes from the Czech 'robota', meaning forced labor.❞</i>
+<i>❝There are more possible chess games than atoms in the observable universe.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
