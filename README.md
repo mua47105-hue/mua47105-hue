@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝Linus Torvalds announced Linux in 1991 as 'just a hobby, won't be big and professional like gnu'.❞</i>
+<i>❝The first domain ever registered was symbolics.com, on March 15, 1985.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
