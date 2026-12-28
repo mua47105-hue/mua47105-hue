@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝'Spam' as junk mail comes from the 1970 Monty Python sketch where the word is chanted endlessly.❞</i>
+<i>❝'Booting' a computer comes from the phrase 'pulling yourself up by your bootstraps'.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
