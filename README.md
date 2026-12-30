@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝The Apollo Guidance Computer that landed humans on the Moon had about 4 KB of RAM.❞</i>
+<i>❝Ray Tomlinson picked the @ symbol for email in 1971 because it was the least-used key on the keyboard.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
