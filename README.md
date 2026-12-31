@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝Ray Tomlinson picked the @ symbol for email in 1971 because it was the least-used key on the keyboard.❞</i>
+<i>❝Android Inc. was a startup Google bought in 2005 — two years before the first Android phone shipped.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
