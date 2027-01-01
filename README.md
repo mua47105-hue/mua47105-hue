@@ -406,7 +406,7 @@ Bring a friend. Play against each other through the comments. Try to checkmate t
 **💡 FRESH FUN FACT, DAILY 🤔:**
 
 <!--STARTS_HERE_FUN_FACT-->
-<i>❝Android Inc. was a startup Google bought in 2005 — two years before the first Android phone shipped.❞</i>
+<i>❝Python is named after Monty Python's Flying Circus, not the snake.❞</i>
 <!--ENDS_HERE_FUN_FACT-->
 
 <div align="center">
